@@ -1,2 +1,27 @@
-# my-little-world-portfolio
-A personal portfolio website built using HTML and CSS to introduce myself, showcase my skills, academic background, achievements, interests, and learning goals. Created as part of the AWS Club recruitment task, with an overview of hosting a static website using AWS S3 and AWS Amplify.
+
+# My Little World – Personal Portfolio
+
+## About the Project
+My Little World is my personal portfolio website
+created using HTML, CSS and Bootstrap.
+
+## Features
+- Personal introduction
+- About Me section
+- Skills and interests
+- Achievements and experiences
+- Contact information
+- Responsive layout
+
+## Technologies Used
+- HTML
+- CSS
+- Bootstrap
+
+## AWS Hosting
+The website can be hosted using Amazon S3
+static website hosting or AWS Amplify.
+
+## Purpose
+Created as part of the First Year AWS Club
+Recruitment Task.
